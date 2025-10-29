@@ -1,0 +1,250 @@
+
+
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Rénovation Énergétique OFFERT - PPF</title>
+    <meta name="description" content="Propriétaires occupants : Obtenez votre audit énergétique gratuit pour calculer vos économies et améliorer votre DPE avec PPF.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* Arrière-plan très clair */
+        }
+        .cta-button {
+            /* Vert vibrant pour l'action */
+            background-color: #10B981; /* Emerald 500 */
+            transition: all 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #059669; /* Emerald 600 */
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.5), 0 4px 6px -2px rgba(16, 185, 129, 0.05);
+        }
+        .section-gradient {
+             /* Gradient subtil pour la section principale (reste blanc/très clair) */
+            background-image: linear-gradient(180deg, #FFFFFF 0%, #E0F2F1 100%);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Chargement de Tailwind CSS pour la personnalisation -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-green': '#059669', /* Pour la marque/confiance */
+                        'accent-orange': '#F59E0B', /* Pour l'urgence/CTA */
+                        // L'accent-blue a été retiré
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- HEADER / HERO SECTION -->
+    <header class="relative overflow-hidden pt-12 pb-24 bg-primary-green text-white">
+        <!-- Image de fond subtile ou motif -->
+        <div class="absolute inset-0 bg-cover bg-center opacity-10" 
+             style="background-image: url('https://images.unsplash.com/photo-1549419137-b6f79e27c1b5?fit=crop&w=1200&q=80');">
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-4">
+                Stop aux Factures Énergétiques Exorbitantes : <span class="text-accent-orange block mt-2">Découvrez Votre Potentiel d'Économies.</span>
+            </h1>
+            
+            <p class="mt-4 text-xl sm:text-2xl font-light max-w-3xl mx-auto mb-10">
+                Propriétaire occupant ? Obtenez votre Audit de Rénovation Énergétique **OFFERT** et sans engagement pour transformer votre maison.
+            </p>
+
+            <a href="https://ppf73.argile.ai/oc/start?teamMemberId=36a5f4bc-d76b-4f06-8062-3a94e72909&branchId=9947b9da-f7e3-45de-93a4-586914e72909"
+               class="cta-button inline-flex items-center justify-center px-10 py-4 border border-transparent text-lg font-bold rounded-xl shadow-2xl uppercase hover:bg-emerald-600 focus:outline-none focus:ring-4 focus:ring-accent-orange focus:ring-offset-2">
+                J'obtiens mon Audit OFFERT!
+            </a>
+
+            <p class="mt-4 text-sm font-medium text-white/80">
+                Offre valable uniquement pour les propriétaires occupants de maisons.
+            </p>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- SECTION 1: LE PROBLÈME - La Nécessité de Rénover -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                    
+                    <div class="order-2 lg:order-1">
+                        <h2 class="text-3xl font-bold mb-6 text-primary-green">
+                            Votre maison mérite mieux que des factures salées et un confort limité.
+                        </h2>
+                        <p class="text-lg mb-6 leading-relaxed">
+                            Saviez-vous qu'une maison mal isolée (classée F ou G) peut gaspiller jusqu'à 60% de l'énergie que vous payez ? Non seulement les coûts de chauffage et de climatisation explosent, mais votre confort quotidien est compromis par des courants d'air et des variations de température constantes.
+                        </p>
+                        <ul class="space-y-3 text-lg text-gray-700">
+                            <li class="flex items-start">
+                                <!-- Icone de Feu (Orange) -->
+                                <span class="text-xl mr-3 text-accent-orange">&#128293;</span>
+                                <span class="flex-1">Factures qui s'envolent, année après année.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <!-- Icone de Froid (Vert, remplace le bleu) -->
+                                <span class="text-xl mr-3 text-primary-green">&#10052;</span>
+                                <span class="flex-1">Inconfort thermique : chaud l'été, froid l'hiver.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <!-- Icone de Maison (Vert) -->
+                                <span class="text-xl mr-3 text-primary-green">&#127969;</span>
+                                <span class="flex-1">Valeur immobilière stagnante due à un DPE médiocre.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="order-1 lg:order-2 mt-10 lg:mt-0">
+                        <!-- L'image placeholder a un fond sombre pour remplacer le bleu -->
+                        <img src="https://placehold.co/600x400/333333/FFFFFF?text=Maison++Thermique+DPE" 
+                             alt="[Image d'une maison avec une déperdition thermique mise en évidence]" 
+                             class="rounded-2xl w-full h-auto card-shadow">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: LA SOLUTION - L'Audit OFFERT : Notre UVP -->
+        <section class="py-20 section-gradient border-t border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold mb-4 text-primary-green">
+                    Notre Audit Énergétique : La feuille de route vers 
+                    <span class="block text-accent-orange">une maison performante et économe.</span>
+                </h2>
+                <p class="text-xl text-gray-600 mb-12 max-w-4xl mx-auto">
+                    Nous ne faisons pas de suppositions. Notre audit, entièrement **OFFERT**, vous fournit des données précises pour prendre la meilleure décision pour votre patrimoine.
+                </p>
+
+                <!-- Bloc de Valeur (Audit Détaillé) -->
+                <div class="grid md:grid-cols-3 gap-8">
+                    
+                    <!-- Bénéfice 1: Travaux Nécessaires (Anciennement bleu, maintenant Vert) -->
+                    <div class="p-8 bg-white rounded-2xl card-shadow flex flex-col items-center text-center">
+                        <span class="text-5xl text-primary-green mb-4">🔬</span>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">1. Priorisation des Travaux</h3>
+                        <p class="text-gray-600">
+                            Nous identifions précisément quels sont les travaux *nécessaires* à effectuer (isolation, chauffage, ventilation) et dans quel ordre. Fini le gaspillage dans des rénovations inutiles !
+                        </p>
+                    </div>
+                    
+                    <!-- Bénéfice 2: Calcul des Économies (Vert) -->
+                    <div class="p-8 bg-white rounded-2xl card-shadow flex flex-col items-center text-center">
+                        <span class="text-5xl text-primary-green mb-4">💰</span>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">2. Gain Financier Garanti</h3>
+                        <p class="text-gray-600">
+                            Calculez vos gains exacts. Notre rapport inclut une projection des montants de vos factures **avant/après** rénovation, vous donnant un ROI (Retour sur Investissement) clair.
+                        </p>
+                    </div>
+
+                    <!-- Bénéfice 3: Amélioration DPE (Orange) -->
+                    <div class="p-8 bg-white rounded-2xl card-shadow flex flex-col items-center text-center">
+                        <span class="text-5xl text-accent-orange mb-4">📈</span>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">3. Classement Énergétique (DPE)</h3>
+                        <p class="text-gray-600">
+                            Découvrez le nouveau classement DPE que votre maison peut atteindre (de F ou G à A ou B), boostant sa valeur immobilière et vous protégeant des futures réglementations.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-12">
+                    <a href="https://ppf73.argile.ai/oc/start?teamMemberId=36a5f4bc-d76b-4f06-8062-3a94e72909&branchId=9947b9da-f7e3-45de-93a4-586914e72909"
+                       class="cta-button inline-flex items-center justify-center px-10 py-4 text-lg font-bold rounded-xl shadow-xl uppercase text-white focus:outline-none focus:ring-4 focus:ring-accent-orange focus:ring-offset-2">
+                        Je demande mon Audit OFFERT MAINTENANT
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SECTION 3: Processus Simple -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-bold mb-12 text-gray-900">
+                    Seulement 3 Étapes Simples pour Démarrer Votre Transition
+                </h2>
+                
+                <div class="grid md:grid-cols-3 gap-10">
+                    
+                    <!-- Étape 1 (Anciennement bleu, maintenant Orange) -->
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 bg-accent-orange/10 text-accent-orange rounded-full flex items-center justify-center text-3xl font-extrabold mb-4">
+                            1
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Réponse au Questionnaire</h3>
+                        <p class="text-gray-600">
+                            Cliquez sur le bouton et remplissez notre rapide questionnaire en ligne pour que nous ayons une première vue de votre logement.
+                        </p>
+                    </div>
+
+                    <!-- Étape 2 (Vert) -->
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 bg-primary-green/10 text-primary-green rounded-full flex items-center justify-center text-3xl font-extrabold mb-4">
+                            2
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Audit Personnalisé OFFERT</h3>
+                        <p class="text-gray-600">
+                            Un expert Mandataire PPF vous contacte pour réaliser votre audit gratuit et établir votre rapport détaillé d'économies.
+                        </p>
+                    </div>
+
+                    <!-- Étape 3 (Orange) -->
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 bg-accent-orange/10 text-accent-orange rounded-full flex items-center justify-center text-3xl font-extrabold mb-4">
+                            3
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Décision et Réalisation</h3>
+                        <p class="text-gray-600">
+                            Recevez votre plan d'action clair. C'est vous qui décidez, en toute connaissance des gains potentiels.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA BLOCK (Passé de bleu à noir/gris foncé) -->
+        <section class="py-16 bg-gray-900 text-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">
+                    Prêt à prendre le contrôle de votre budget énergétique ?
+                </h2>
+                <p class="text-xl mb-8 font-light">
+                    Ne laissez pas les incertitudes vous coûter cher. Votre Audit est 100% gratuit et sans obligation.
+                </p>
+
+                <a href="https://ppf73.argile.ai/oc/start?teamMemberId=36a5f4bc-d76b-4f06-8062-3a94e72909&branchId=9947b9da-f7e3-45de-93a4-586914e72909"
+                   class="cta-button inline-flex items-center justify-center px-10 py-5 text-xl font-bold rounded-xl shadow-2xl uppercase text-white focus:outline-none focus:ring-4 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-900">
+                    OUI, Je Veux Mon Audit GRATUIT !
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER (Déjà en noir/gris foncé) -->
+    <footer class="py-6 bg-gray-900 text-gray-400 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            <p class="mb-3 md:mb-0">© 2025 - Mandataire en rénovation énergétique chez PPF. Tous droits réservés.</p>
+            <div class="space-x-4">
+                <a href="#" class="hover:text-white transition duration-200" onclick="alert('Lien vers les mentions légales/CGU/Politique de confidentialité fictif')">Mentions Légales</a>
+                <a href="#" class="hover:text-white transition duration-200" onclick="alert('Lien vers le contact fictif')">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
